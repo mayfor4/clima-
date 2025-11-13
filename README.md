@@ -1,16 +1,25 @@
-# clima
+#Proyecto Flutter - Consumo Seguro de API REST (OpenWeatherMap)
 
-A new Flutter project.
+## Descripción
+Aplicación Flutter que **consume la API REST de OpenWeatherMap** para consultar el clima por ciudad.  
+Incluye **manejo seguro de la API key**, **validación de entrada**, **manejo de errores**, **reintentos (retry exponencial)** y **cache defensiva**.  
+Cumple con las prácticas recomendadas por **OWASP** y los **criterios técnicos** del laboratorio.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+##  Características principales
+-Consumo de API REST (OpenWeatherMap)  
+-Manejo seguro de secretos (`.env`)  
+-HTTPS, timeouts y retry exponencial  
+-Validación y sanitización de la entrada (seguridad OWASP)  
+-Cache defensiva para reducir peticiones  
+-Manejo de estados: cargando / error / éxito / vacío  
+-Interfaz moderna y responsive  
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Instalación y configuración
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### 1️ Clonar el repositorio
+```bash
+git clone https://github.com/mayfor4/flutter_weather_app.git
